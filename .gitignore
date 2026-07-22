@@ -1,0 +1,19 @@
+# Runtime files
+logs/*
+!logs/.gitkeep
+
+# Local machine configuration
+config/local.*
+config/*.local.*
+
+# AutoHotkey compiled output
+dist/
+*.exe
+
+# IDE metadata
+.idea/
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
